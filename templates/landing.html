@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoMaster - Welcome</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-12 text-center">
+                    <div class="hero-content" data-aos="fade-up">
+                        <div class="welcome-badge mb-4" data-aos="zoom-in" data-aos-delay="100">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+
+                        <h1 class="hero-title mb-4" data-aos="fade-up" data-aos-delay="200">
+                            ⋆｡°✩ Welcome to TodoMaster ✩°｡⋆
+                        </h1>
+
+                        <h2 class="hero-subtitle mb-4" data-aos="fade-up" data-aos-delay="300">
+                            Organize • Focus • Achieve
+                        </h2>
+
+                        <p class="hero-description mb-5" data-aos="fade-up" data-aos-delay="400">
+                            Welcome to your smart task-management app! Stay organized, boost your productivity, and manage your tasks in a clean and intelligent workspace designed for comfort and long-term use.
+                        </p>
+
+                        <div class="feature-highlight mb-5" data-aos="fade-up" data-aos-delay="500">
+                            <p class="mb-0">
+                                This platform is built with a user-friendly interface and includes multiple display modes, including <strong>Dark Mode</strong> and <strong>Eye-Comfort Mode</strong>, to protect your eyes during long study or work sessions.
+                            </p>
+                        </div>
+
+                        <a href="/dashboard" class="btn btn-primary btn-lg cta-button" data-aos="zoom-in" data-aos-delay="600">
+                            <i class="fas fa-rocket me-2"></i>Start Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Icons -->
+        <div class="floating-icons">
+            <i class="fas fa-tasks floating-icon" style="top: 15%; left: 10%;"></i>
+            <i class="fas fa-check-double floating-icon" style="top: 25%; right: 15%;"></i>
+            <i class="fas fa-calendar-alt floating-icon" style="bottom: 20%; left: 15%;"></i>
+            <i class="fas fa-clock floating-icon" style="bottom: 30%; right: 10%;"></i>
+            <i class="fas fa-star floating-icon" style="top: 40%; right: 5%;"></i>
+            <i class="fas fa-lightbulb floating-icon" style="top: 60%; left: 5%;"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="about-card" data-aos="fade-up">
+                        <h3 class="section-title mb-4">
+                            <i class="fas fa-info-circle me-2"></i>About the App
+                        </h3>
+                        <p class="about-text">
+                            This To-Do List web application helps users manage their daily tasks with ease and efficiency. You can add tasks, select task types, set priority, schedule time and date, and track task completion — all within a visually comfortable and customizable interface.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section py-5">
+        <div class="container">
+            <h3 class="text-center mb-5" data-aos="fade-up">
+                <i class="fas fa-star me-2"></i>Key Features
+            </h3>
+
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-plus-circle"></i>
+                        </div>
+                        <h5>Add & Manage Tasks</h5>
+                        <p>Create tasks with title, description, type, priority, date, and time</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h5>Custom Task Types</h5>
+                        <p>Create, edit, and organize your own task categories with colors</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <h5>Multiple Themes</h5>
+                        <p>Light, Dark, and Eye-Comfort modes for extended usage</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-edit"></i>
+                        </div>
+                        <h5>Edit Anytime</h5>
+                        <p>Update task details, change types, or modify priorities easily</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-check-double"></i>
+                        </div>
+                        <h5>Track Progress</h5>
+                        <p>Mark tasks as completed with smooth animations</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-save"></i>
+                        </div>
+                        <h5>Auto Save</h5>
+                        <p>Your tasks are automatically saved to the database</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-text mb-2">
+                        <i class="fas fa-code me-2"></i>Designed & Developed by
+                    </p>
+                    <p class="footer-names mb-2">
+                        <strong>Salah Mahdi Qasem Saeed</strong> & <strong>Albaraa Nasr Abdullah</strong>
+                    </p>
+                    <p class="footer-info mb-0">
+                        B.Sc IT, 2nd Year — GYP College, MGM University
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+
+</html>
