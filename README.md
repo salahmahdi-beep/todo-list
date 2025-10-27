@@ -269,7 +269,7 @@ For issues or questions, please contact the developers through your institution.
 
 ---
 
-**Made with ❤️ by IT Students at MGM University**
+**Made with ❤️ by Salah Mahdi Qasem Saeed  IT Students at MGM University**
 
 ## 🎓 Learning Outcomes
 
